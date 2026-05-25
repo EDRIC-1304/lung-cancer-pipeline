@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv
+venv/
+ENV/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Large Data & Datasets
+data/
+datasets/
+LIDC-IDRI/
+classification_dataset/
+processed_dataset/
+cropped_nodules/
+
+# Images
+CT SCAN/__pycache__
+CT SCAN/checkpoints/
+CT SCAN/data/
+CT SCAN/test/
+
+
+# Models & Checkpoints
+checkpoints/
+trained_models/
+*.pth
+*.pt
+*.h5
+*.pkl
+*.pickle
+
+# Output & Logs
+test_output/
+output/
+logs/
+*.log
+
+# CSV Files (data files - keep in repo if small, adjust as needed)
+# Uncomment below to ignore ALL csvs, or list specific ones to keep
+# *.csv
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+yolo5/
