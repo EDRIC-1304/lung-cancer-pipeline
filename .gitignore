@@ -48,9 +48,14 @@ env/
 data/
 datasets/
 LIDC-IDRI/
+IQ-OTH/
+KaggleDataset1/
 classification_dataset/
+classification_dataset_split/
 processed_dataset/
 cropped_nodules/
+unified_cropped/
+nodule_extraction/
 
 # Images
 CT SCAN/__pycache__
@@ -61,6 +66,13 @@ CT SCAN/test/
 
 # Models & Checkpoints
 checkpoints/
+checkpoints*/
+classifier_checkpoints/
+densenet_checkpoints/
+densenet_split_checkpoint/
+resnet_split_checkpoint/
+swin_checkpoints/
+swin_split_checkpoint/
 trained_models/
 *.pth
 *.pt
@@ -90,3 +102,81 @@ Thumbs.db
 *.backup
 
 yolo5/
+
+
+classification_dataset
+classification_dataset_split
+
+G:\LungCancerDetection\dataset_split\train
+# -------------------------------
+# Additional organized ignores
+# -------------------------------
+
+# Python testing, coverage and cache
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# General caches and transient files
+.cache/
+_cache/
+tmp/
+temp/
+*/temp/
+
+# Experiment tracking / tracking artifacts
+wandb/
+mlruns/
+
+# TensorBoard and run artifacts
+runs/
+tb_logs/
+
+# YOLOv5 training outputs (folder-specific)
+yolov5/runs/
+yolov5/weights/
+yolov5/exp*/
+
+# Model export / intermediate model artifacts
+*.ckpt
+*.onnx
+*.tflite
+*.pb
+*.h5
+*.ckpt.meta
+
+# Prediction / inference outputs, visualizations, exported images
+predictions/
+predicted_images/
+visualizations/
+exports/
+exported_reports/
+
+# Logs (folder-specific preference already exists but keep common names)
+logs/
+log/
+*.log
+
+# IDE / editor (keep but ensure minimal)
+.vscode/
+.idea/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Large generated dataset folders that are safe to ignore (keep dataset_split intact)
+processed_dataset/
+cropped_nodules/
+unified_cropped/
+
+# Temporary Jupyter checkpoints (already covered but explicit)
+.ipynb_checkpoints/
+
+# macOS / Windows system files
+.DS_Store
+Thumbs.db
