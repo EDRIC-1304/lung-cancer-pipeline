@@ -180,3 +180,6 @@ unified_cropped/
 # macOS / Windows system files
 .DS_Store
 Thumbs.db
+
+evaluation\no_nodule
+evaluation\nodule

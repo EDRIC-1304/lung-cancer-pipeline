@@ -1,0 +1,18 @@
+DENSENET121 INTERNAL TEST RESULTS
+============================================================
+
+Accuracy    : 0.7684
+Precision   : 0.7742
+Recall      : 0.7579
+F1 Score    : 0.7660
+Specificity : 0.7789
+ROC-AUC     : 0.8203
+
+              precision    recall  f1-score   support
+
+      Benign     0.7629    0.7789    0.7708        95
+   Malignant     0.7742    0.7579    0.7660        95
+
+    accuracy                         0.7684       190
+   macro avg     0.7685    0.7684    0.7684       190
+weighted avg     0.7685    0.7684    0.7684       190

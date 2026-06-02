@@ -1,0 +1,24 @@
+RESNET18 INTERNAL TEST EVALUATION
+============================================================
+
+Accuracy     : 0.7053
+Precision    : 0.8095
+Recall       : 0.5368
+F1 Score     : 0.6456
+Specificity  : 0.8737
+ROC-AUC      : 0.7693
+
+Confusion Matrix
+[[83 12]
+ [44 51]]
+
+Classification Report
+
+              precision    recall  f1-score   support
+
+      benign     0.6535    0.8737    0.7477        95
+   malignant     0.8095    0.5368    0.6456        95
+
+    accuracy                         0.7053       190
+   macro avg     0.7315    0.7053    0.6967       190
+weighted avg     0.7315    0.7053    0.6967       190

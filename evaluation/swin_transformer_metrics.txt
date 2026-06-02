@@ -1,0 +1,18 @@
+SWIN TRANSFORMER INTERNAL TEST RESULTS
+============================================================
+
+Accuracy    : 0.7579
+Precision   : 0.7475
+Recall      : 0.7789
+F1 Score    : 0.7629
+Specificity : 0.7368
+ROC-AUC     : 0.8257
+
+              precision    recall  f1-score   support
+
+      Benign     0.7692    0.7368    0.7527        95
+   Malignant     0.7475    0.7789    0.7629        95
+
+    accuracy                         0.7579       190
+   macro avg     0.7584    0.7579    0.7578       190
+weighted avg     0.7584    0.7579    0.7578       190

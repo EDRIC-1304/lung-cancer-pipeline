@@ -1,0 +1,17 @@
+YOLOv5 (Nodule vs No Nodule)
+==================================================
+
+Accuracy    : 0.8150
+Precision   : 0.7647
+Recall      : 0.9100
+F1 Score    : 0.8311
+Specificity : 0.7200
+
+              precision    recall  f1-score   support
+
+   No Nodule       0.89      0.72      0.80       200
+      Nodule       0.76      0.91      0.83       200
+
+    accuracy                           0.81       400
+   macro avg       0.83      0.81      0.81       400
+weighted avg       0.83      0.81      0.81       400

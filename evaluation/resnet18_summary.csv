@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1 Score,Specificity,ROC-AUC
+ResNet18,0.7053,0.8095,0.5368,0.6456,0.8737,0.7693
