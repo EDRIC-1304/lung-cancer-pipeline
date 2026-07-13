@@ -1,0 +1,9 @@
+path: G:/LungCancerDetection/evaluation
+
+train:
+val: images
+
+nc: 1
+
+names:
+  0: nodule
