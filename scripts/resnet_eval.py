@@ -16,7 +16,7 @@
 # Saves everything inside:
 # G:\LungCancerDetection\evaluation
 #
-# Evaluates ONLY the INTERNAL TEST SET
+# Evaluates ONLY the EXTERNAL TEST SET
 #
 # =========================================================
 
@@ -115,13 +115,13 @@ eval_transform = transforms.Compose([
 # DATASET
 # =========================================================
 
-INTERNAL_TEST_PATH = os.path.join(
+EXTERNAL_TEST_PATH = os.path.join(
     DATASET_ROOT,
-    "internal_test"
+    "external_test"
 )
 
 dataset = datasets.ImageFolder(
-    INTERNAL_TEST_PATH,
+    EXTERNAL_TEST_PATH,
     transform=eval_transform
 )
 
@@ -299,7 +299,7 @@ summary_df.to_csv(
 
     os.path.join(
         EVALUATION_DIR,
-        "resnet18_summary.csv"
+        "resnet18_external_summary.csv"
     ),
 
     index=False
@@ -313,7 +313,7 @@ with open(
 
     os.path.join(
         EVALUATION_DIR,
-        "resnet18_metrics.txt"
+        "resnet18_external_metrics.txt"
     ),
 
     "w"
@@ -321,7 +321,7 @@ with open(
 ) as f:
 
     f.write(
-        "RESNET18 INTERNAL TEST EVALUATION\n"
+        "RESNET18 EXTERNAL TEST EVALUATION\n"
     )
 
     f.write(
@@ -425,7 +425,7 @@ plt.savefig(
 
     os.path.join(
         EVALUATION_DIR,
-        "resnet18_confusion_matrix.png"
+        "resnet18_external_confusion_matrix.png"
     ),
 
     dpi=300,
@@ -484,7 +484,7 @@ plt.savefig(
 
     os.path.join(
         EVALUATION_DIR,
-        "resnet18_roc_curve.png"
+        "resnet18_external_roc_curve.png"
     ),
 
     dpi=300,
@@ -508,7 +508,7 @@ pred_df.to_csv(
 
     os.path.join(
         EVALUATION_DIR,
-        "resnet18_predictions.csv"
+        "resnet18_external_predictions.csv"
     ),
 
     index=False

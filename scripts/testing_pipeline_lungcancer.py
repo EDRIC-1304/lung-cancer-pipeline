@@ -85,16 +85,13 @@ st.set_page_config(
 
 st.title("🫁 Lung Cancer Detection System")
 
-st.markdown(
-    """
-    Upload a CT/X-ray scan for:
+st.markdown("""
+Upload a CT/X-ray scan for:
 
-    - Nodule Detection using YOLOv5
-    - Automatic Normal Detection
-    - Benign vs Malignant Classification
-    - Multi-Model Comparison
-    """
-)
+- Nodule Detection using YOLOv5
+- Benign vs Malignant Classification
+- Multi-Model Comparison
+""")
 
 # =========================================================
 # SIDEBAR
@@ -387,13 +384,10 @@ if uploaded_file is not None:
     # NORMAL CASE
     # =====================================================
 
-    if (
-        not nodule_detected
-        or best_conf < 0.2
-    ):
+    if not nodule_detected:
 
         st.success(
-            "✅ No Nodule Detected — Scan Appears Normal"
+            "✅ No Nodule Detected"
         )
 
         left_col, right_col = st.columns([1.4, 1])
@@ -424,10 +418,9 @@ if uploaded_file is not None:
 
             st.header("📊 Results Panel")
 
-            st.success("NORMAL")
-
+            st.success("NO NODULE DETECTED")
             st.write(
-                "No suspicious nodules detected"
+                "No pulmonary nodule was detected."
             )
 
             st.info(
@@ -439,6 +432,10 @@ if uploaded_file is not None:
     # =====================================================
 
     else:
+
+        if cropped_nodule is None or cropped_nodule.size == 0:
+         st.error("Unable to crop detected nodule.")
+         st.stop()
 
         classifier_model = get_classifier(
             selected_model
