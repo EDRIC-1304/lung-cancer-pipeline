@@ -57,21 +57,21 @@ CLASS_NAMES = [
 # =========================================================
 
 YOLO_MODEL_PATH = (
-    r"G:\LungCancerDetection\yolov5\runs\train\exp4\weights\best.pt"
+    r"D:\FY Project\lung-cancer-pipeline\yolov5\yolov5\runs\train\exp4\weights\best.pt"
 )
 
 MODEL_PATHS = {
 
     "ResNet18":
-    r"G:\LungCancerDetection\trained_models\resnet18_split_classifier_final.pth",
+    r"D:\FY Project\lung-cancer-pipeline\trained_models\resnet18_split_classifier_final.pth",
 
     # Uncomment when available
 
     "DenseNet121":
-    r"G:\LungCancerDetection\trained_models\densenet121_split_classifier_final.pth",
+    r"D:\FY Project\lung-cancer-pipeline\trained_models\densenet121_split_classifier_final.pth",
 
     "Swin Transformer":
-    r"G:\LungCancerDetection\trained_models\swin_transformer_split_classifier_final.pth"
+    r"D:\FY Project\lung-cancer-pipeline\trained_models\swin_transformer_split_classifier_final.pth"
 }
 
 # =========================================================
