@@ -85,13 +85,7 @@ st.set_page_config(
 
 st.title("🫁 Lung Cancer Detection System")
 
-st.markdown("""
-Upload a CT/X-ray scan for:
 
-- Nodule Detection using YOLOv5
-- Benign vs Malignant Classification
-- Multi-Model Comparison
-""")
 
 # =========================================================
 # SIDEBAR
@@ -394,24 +388,11 @@ if uploaded_file is not None:
 
         with left_col:
 
-            st.header("🔬 Pipeline Visualization")
+            st.header("🫁 Original Lung Scan")
 
-            st.write("### 1. Original Scan")
             st.image(
-                original_image,
-                use_container_width=True
-            )
-
-            st.write("### 2. Preprocessed Scan")
-            st.image(
-                preprocessed,
-                use_container_width=True
-            )
-
-            st.write("### 3. YOLOv5 Detection")
-            st.image(
-                detection_image,
-                use_container_width=True
+            original_image,
+            use_container_width=True
             )
 
         with right_col:
@@ -489,33 +470,21 @@ if uploaded_file is not None:
 
         with left_col:
 
-            st.header("🔬 Pipeline Visualization")
+            st.header("🫁 Original Lung Scan")
 
-            st.write("### 1. Original Scan")
             st.image(
-                original_image,
-                use_container_width=True
+            original_image,
+            use_container_width=True
             )
 
-            st.write("### 2. Preprocessed Scan")
+            st.write("### Detected Nodule")
+
             st.image(
-                preprocessed,
-                use_container_width=True
+            enlarged_nodule,
+            width=350
             )
 
-            st.write("### 3. YOLOv5 Nodule Detection")
-            st.image(
-                detection_image,
-                use_container_width=True
-            )
-
-            st.write("### 4. Cropped Nodule (Expanded)")
-            st.image(
-                enlarged_nodule,
-                use_container_width=False,
-                width=450
-            )
-
+            
         # ================================================
         # RIGHT PANEL
         # ================================================
