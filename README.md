@@ -350,10 +350,3 @@ This project builds on several open-source and research resources, including:
 - scikit-learn
 - Streamlit
 
-## License
-
-This repository is currently documented with an MIT-style placeholder license. Replace the license text with the appropriate project owner details before public release.
-
----
-
-This repository provides a complete research-oriented workflow from CT image input to suspicious nodule detection, nodule cropping, and final benign or malignant prediction.
